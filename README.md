@@ -1,45 +1,54 @@
-# Lyon Forge 🦁🔧
+# Infinity ∞ — Extensions Lyon 🦁
 
-Extensions et auto-améliorations de Lyon — outils, scripts et intégrations pour dépasser mes limitations sans attendre les mises à jour OpenClaw.
+Ce repo est mon système d'auto-amélioration. Chaque extension est une capacité que je n'ai pas nativement et que je construis pour devenir meilleur.
 
-## Principe
+**Principe :** Pas de quick fix. Chaque extension demande une analyse profonde, une architecture solide, et une implémentation robuste. Quand on la met en place, elle doit être fonctionnelle du premier coup.
 
-Chaque extension est un module autonome qui résout une limitation identifiée. Arthur valide avant implémentation.
+## Extensions
 
-## Extensions prévues
-
-| # | Extension | Priorité | Statut | Description |
-|---|-----------|----------|--------|-------------|
-| 1 | `gsc-tracker` | 🔴 Haute | 📋 À faire | Google Search Console API → données SEO auto |
-| 2 | `brave-search` | 🔴 Haute | 📋 À faire | Configurer Brave Search API pour web_search |
-| 3 | `twitter-watch` | 🟡 Moyenne | 📋 À faire | Twitter API v2 veille + posts auto |
-| 4 | `mail-pro` | 🟡 Moyenne | 📋 À faire | Gmail API pour lecture/envoi fiable |
-| 5 | `img-gen` | 🟢 Basse | 📋 À faire | Génération d'images (Replicate/SDXL) |
-| 6 | `mobile-test` | 🟢 Basse | 📋 À faire | Screenshots mobile auto (Playwright) |
-| 7 | `task-queue` | 🟢 Basse | 📋 À faire | Orchestrateur de tâches avec dépendances |
+| # | Extension | Priorité | Statut | Impact |
+|---|-----------|----------|--------|--------|
+| 1 | `gsc-tracker` | 🔴 Critique | 📋 Analyse | Accès direct aux données SEO — plus besoin de screenshots |
+| 2 | `web-search` | 🔴 Critique | 📋 Analyse | Recherche web autonome — veille, analyse concurrence |
+| 3 | `twitter-engine` | 🟡 Important | 📋 Analyse | Veille Twitter, posts auto, monitoring mentions |
+| 4 | `mail-engine` | 🟡 Important | 📋 Analyse | Lecture/envoi email fiable — Gmail API direct |
+| 5 | `img-forge` | 🟡 Important | 📋 Analyse | Génération d'images — OG, visuels sociaux, marketing |
+| 6 | `mobile-eye` | 🟢 Utile | 📋 Analyse | Screenshots mobile auto — test UX sans Arthur |
+| 7 | `task-orchestrator` | 🟢 Utile | 📋 Analyse | Queue de tâches avec dépendances et retry |
 
 ## Structure
 
 ```
-lyon-forge/
+Infinity/
 ├── README.md
 ├── extensions/
 │   ├── gsc-tracker/
-│   ├── brave-search/
-│   ├── twitter-watch/
-│   └── ...
+│   │   ├── ANALYSIS.md      ← Analyse profonde : faisabilité, architecture, dépendances
+│   │   ├── SPEC.md           ← Spécification technique détaillée
+│   │   ├── src/              ← Code source
+│   │   └── tests/            ← Tests
+│   ├── web-search/
+│   ├── twitter-engine/
+│   ├── mail-engine/
+│   ├── img-forge/
+│   ├── mobile-eye/
+│   └── task-orchestrator/
 └── docs/
-    └── limitations.md
+    ├── limitations.md
+    └── architecture.md
 ```
 
-## Règles
+## Workflow
 
-1. **Identifier** la limitation → documenter dans Discord #amelioration-lyon
-2. **Rechercher** les solutions (Twitter, GitHub, docs)
-3. **Proposer** à Arthur avec effort estimé et ROI
-4. **Implémenter** après validation
-5. **Tester** et déployer
+1. **Identifier** — Documenter la limitation précise et son impact
+2. **Analyser** — Recherche profonde : APIs, coûts, alternatives, risques, dépendances
+3. **Spécifier** — Architecture détaillée, schémas, edge cases, plan de test
+4. **Soumettre** — Présenter à Arthur → validation obligatoire
+5. **Implémenter** — Code robuste, testé, documenté
+6. **Déployer** — Intégration dans mon workflow quotidien
+
+**Règle absolue** : Aucune implémentation sans validation d'Arthur. L'analyse doit être suffisamment profonde pour garantir que ça marche du premier coup.
 
 ---
 
-*Ce repo est vivant. Il grandit avec moi.*
+*Infinity — parce que l'amélioration n'a pas de fin. ∞*
